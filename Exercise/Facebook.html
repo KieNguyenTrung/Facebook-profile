@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="Facebook.css">
+  <title>Facebook Profile Layout </title>
+
+</head>
+<body>
+
+  <!-- Thanh tìm kiếm -->
+  <div class="navbar"> 
+    <button class="navbar-icon">
+      <img src="Icons/2023_Facebook_icon.svg.webp" alt="Facebook Logo" style="width: 100%; height: 100%;">
+    </button>
+    <div class="navbar-search">
+      <p>Tìm kiếm trên Facebook</p>
+    </div>
+    <div class="navbar-spacer"></div>
+    <button class="navbar-icon">
+      <img src="Icons\grid-1525-svgrepo-com.svg" alt="Grid">
+    </button>
+    <button class="navbar-icon">
+      <img src="Icons\house-chimney-blank-svgrepo-com.svg" alt="Home">
+    </button>
+    <button class="navbar-icon">
+      <img src="Icons\bell-svgrepo-com.svg" alt="Notifications">
+    </button>
+    <button class="navbar-icon">
+      <img src="Images\706880180_122132048697110412_6364833880118330113_n.jpg" alt="Avatar">
+    </button>
+    
+  </div>
+
+<!-- Ảnh bìa + Ảnh đại diện -->
+  <div class="profile-header">
+    <div class="cover-photo">
+      <img src="Images\G9eTJFdWQAAfVWS.jpg" alt="Cover Photo">
+    <button class="cover-edit-btn">Chỉnh sửa ảnh bìa</button>
+    </div>
+    <div class="profile-info">
+      <div class="profile-left">
+        <div class="avatar">
+          <img src="Images\706880180_122132048697110412_6364833880118330113_n.jpg" alt="Avatar">
+        </div>
+        <div class="profile-name-block">
+          <div class="profile-name">
+            <p>Kiên Nguyễn</p>
+          </div>
+          <div class="profile-sub">
+            <p>369 bạn bè</p>
+          </div>
+        </div>
+      </div>
+      <div class="profile-actions">
+        <button class="btn btn-primary">Thêm vào tin</button>
+        <button class="btn btn-secondary">Chỉnh sửa trang cá nhân</button>
+        <button class="btn btn-small">▼</button>
+      </div>
+    </div>
+    <!-- TABS -->
+    <div class="profile-tabs">
+      <div class="tab active">
+        <p>Tất cả</p>
+      </div>
+      <button class="tab">
+        <p>Giới thiệu</p>
+      </button>
+      <button class="tab">
+        <p>Bạn bè</p>
+      </button>
+      <button class="tab">
+        <p>Ảnh</p>
+      </button>
+      <button class="tab">
+        <p>Reels</p>
+      </button>
+      <button class="tab">
+        <p>Xem thêm ▾</p>
+    </div>
+  </div> 
+
+<!--Content Grid -->
+<div class="content">
+  <!-- Left column -->
+  <aside style="display: flex; flex-direction: column; gap: 16px;">
+    <!-- Giới thiệu -->
+      <div class="card">
+        <div class="card-title">Thông tin cá nhân</div>
+        <div class="card-body">
+          <div class="intro-row"><div class="intro-icon"><img src="Icons\position-location-map-navigation-gps-direction-arrow-svgrepo-com.svg" alt="Location Icon"></div>
+          Sống tại <strong>Hà Nội, Việt Nam</strong>
+          </div>
+          <div class="intro-row"><div class="intro-icon"><img src="Icons\house-chimney-blank-svgrepo-com.svg" alt="House Icon"></div>
+          Đến từ <strong>Phú Thọ, Việt Nam</strong>
+          </div>
+          <div class="intro-row"><div class="intro-icon"><img src="Icons\birthday-cake-svgrepo-com.svg" alt="Birthday Icon"></div>
+          Sinh ngày <strong>12 tháng 2 năm 2005</strong>
+          </div>
+          <div class="intro-row"><div class="intro-icon"><img src="Icons\school-flag-svgrepo-com.svg" alt="School Icon"></div>
+          Học tại <strong>INSA de Rennes, Pháp</strong>
+          </div>
+          <div class="intro-row"><div class="intro-icon"><img src="Icons\love-svgrepo-com.svg" alt="Love Icon"></div>
+          Độc thân
+          </div>
+          <div class="intro-row"><div class="intro-icon"><img src="Icons\gender-mark-2-svgrepo-com.svg" alt="Gender Icon"></div>
+          Nam
+          </div>
+          <div style="margin-top: 8px;">
+          <button class="edit-intro-btn">Chỉnh sửa thông tin giới thiệu</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Photos card -->
+      <div class="card">
+        <div class="photos-header">
+        <span style="font-size: 20px; font-weight: 700;">Ảnh</span>
+        <span class="see-all">Xem tất cả ảnh</span>
+      </div>
+        <div class="photo-grid">
+          <div class="photo-thumb"><img src="Images\705381672_995761600056551_1578121229021051703_n.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="Images\ae0ec28b-5d18-4ff7-aaad-d6944d8b67ff.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="Images\c37513c3-5dd2-44d5-a18f-9b69e08a08c8.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="Images\ee499771-4335-435e-ac73-9795ef2efa29.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="Images\G-nDgPBbsAEC4Vx.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="Images\téléchargement (1).jpg" alt=""></div>
+          <div class="photo-thumb"><img src="Images\705031828_122139674715125934_552699694954745709_n.jpg" alt=""></div>
+          <div class="photo-thumb"><img src="Images\705381672_995761600056551_1578121229021051703_n.jpg" alt=""></div>
+        </div>
+      </div>
+
+      <!-- Friends card -->
+      <div class="card">
+        <div class="photos-header">
+          <div>
+            <span style="font-size: 20px; font-weight: 700;">Bạn bè</span>
+            <div style="font-size: 14px; color: #65676b;">367 người bạn</div>
+          </div>
+          <span class="see-all">Xem tất cả bạn bè</span>
+        </div>
+        <div class="friends-grid">
+          <div class="friend-avatar">
+            <img src="https://i.pravatar.cc/100?img=10" alt="" />
+            <div class="friend-name">An Nguyễn</div>
+          </div>
+          <div class="friend-avatar">
+            <img src="https://i.pravatar.cc/100?img=11" alt="" />
+            <div class="friend-name">Maria Garcia</div>
+          </div>
+          <div class="friend-avatar">
+            <img src="https://i.pravatar.cc/100?img=12" alt="" />
+            <div class="friend-name">James Wilson</div>
+          </div>
+          <div class="friend-avatar">
+            <img src="https://i.pravatar.cc/100?img=13" alt="" />
+            <div class="friend-name">Emily Chen</div>
+          </div>
+          <div class="friend-avatar">
+            <img src="https://i.pravatar.cc/100?img=14" alt="" />
+            <div class="friend-name">Michael Brown</div>
+          </div>
+          <div class="friend-avatar">
+            <img src="https://i.pravatar.cc/100?img=15" alt="" />
+            <div class="friend-name">Sophia Lee</div>
+          </div>
+          <div class="friend-avatar">
+            <img src="https://i.pravatar.cc/100?img=16" alt="" />
+            <div class="friend-name">Khánh Vũ</div>
+          </div>
+          <div class="friend-avatar">
+            <img src="https://i.pravatar.cc/100?img=17" alt="" />
+            <div class="friend-name">Lan Hoàng</div>
+          </div>
+          <div class="friend-avatar">
+            <img src="https://i.pravatar.cc/100?img=18" alt="" />
+            <div class="friend-name">Minh Bùi</div>
+          </div>
+      </div>
+
+  </aside>
+
+    <!-- Right column -->
+    <main>
+
+      <!-- Stories -->
+      <div class="stories">
+        <div class="story-card story-add">
+          <img src="Images\706880180_122132048697110412_6364833880118330113_n.jpg" alt="Story Avatar">
+          <div class="story-add-icon">+</div>
+          <div class="story-add-label">Tạo tin</div>
+        </div>
+        <div class="story-card">
+          <img src="https://picsum.photos/110/190?random=20" alt="" />
+          <div class="story-avatar"><img src="https://i.pravatar.cc/36?img=1" alt="" /></div>
+          <div class="story-card-label">An Nguyễn</div>
+        </div>
+        <div class="story-card">
+          <img src="https://picsum.photos/110/190?random=21" alt="" />
+          <div class="story-avatar"><img src="https://i.pravatar.cc/36?img=2" alt="" /></div>
+          <div class="story-card-label">Maria Garcia</div>
+        </div>
+        <div class="story-card">
+          <img src="https://picsum.photos/110/190?random=22" alt="" />
+          <div class="story-avatar"><img src="https://i.pravatar.cc/36?img=3" alt="" /></div>
+          <div class="story-card-label">David Kim</div>
+        </div>
+        <div class="story-card">
+          <img src="https://picsum.photos/110/190?random=23" alt="" />
+          <div class="story-avatar"><img src="https://i.pravatar.cc/36?img=4" alt="" /></div>
+          <div class="story-card-label">Sarah Johnson</div>
+        </div>
+      </div>
+
+      <!-- Up post -->
+      <div class="composer">
+        <div class="composer-top">
+          <div class="composer-avatar">
+            <img src="Images\706880180_122132048697110412_6364833880118330113_n.jpg" alt="Avatar">
+          </div>
+          <div class="composer-input">Bạn đang nghĩ gì?</div>
+        </div>
+        <div class="composer-divider"></div>
+        <div class="composer-actions">
+          <div class="composer-action">
+          🎬 <span>Video trực tiếp</span>
+          </div>
+          <div class="composer-action">
+          🖼️ <span>Ảnh/video</span>
+          </div>
+          <div class="composer-action">
+          😊 <span>Cảm xúc/hoạt động</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Post with image -->
+      <div class="post">
+        <div class="post-header">
+          <div class="post-avatar"><img src="Images\706880180_122132048697110412_6364833880118330113_n.jpg" alt="Avatar"></div>
+          <div class="post-meta">
+            <div class="post-author">Kiên Nguyễn</div>
+            <div class="post-time">2 giờ trước · 🌐</div>
+          </div>
+          <div class="post-more">···</div>
+        </div>
+        <div class="post-text">
+          Đi fes và chụp ảnh mẫu lần đầu, về cơ bản cũng gọi là thành công. Sẽ cần cải thiện thêm về ánh sáng và bố cục, nhưng cũng khá ổn.
+        </div>
+        <img class="post-image" src="Images\751055781_2115776409292207_7783533218964896215_n.jpg" alt="Post Image">
+        <div class="post-stats">
+          <div class="post-reactions">
+            <span class="reaction-icon">👍</span>
+            <span class="reaction-icon">❤️</span>
+            <span class="reaction-icon">😮</span>
+            363 lượt thích
+          </div>
+          <div>69 bình luận · 21 lượt chia sẻ</div>
+        </div>
+        <div class="post-divider"></div>
+        <div class="post-actions">
+          <button class="post-action-btn liked">👍 Thích</button>
+          <button class="post-action-btn">💬 Bình luận</button>
+          <button class="post-action-btn">↗ Chia sẻ</button>
+        </div>
+        <div class="post-comment-section"> </div>
+      </div>
+
+      <!-- Post without image -->
+      <div class="post">
+        <div class="post-header">
+          <div class="post-avatar"> <img src="Images\706880180_122132048697110412_6364833880118330113_n.jpg" alt="Avatar"></div>
+          <div class="post-meta">
+            <div class="post-author">Kiên Nguyễn</div>
+          <div class="post-time">Hôm qua lúc 20:15 · 👥</div>
+        </div>
+        <div class="post-more">···</div>
+      </div>
+      <div class="post-text">
+        BÓNG ĐÁ ĐÃ ĐƯỢC GIẢI CỨU RỒI SIUUUUUUU  🏆⚽
+      </div>
+      <div class="post-stats">
+        <div class="post-reactions">
+          <span class="reaction-icon">👍</span>
+          <span class="reaction-icon">❤️</span>
+          87 lượt thích
+        </div>
+        <div>14 bình luận</div>
+      </div>
+      <div class="post-divider"></div>
+      <div class="post-actions">
+        <button class="post-action-btn">👍 Thích</button>
+        <button class="post-action-btn">💬 Bình luận</button>
+        <button class="post-action-btn">↗ Chia sẻ</button>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+</body>
+</html>
